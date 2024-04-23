@@ -1,0 +1,1 @@
+Text Gen, TTS, STT, Computer Vision, Video Understanding, Web Scraping, Code Completion, Essay Writing, Humanization, Paraphrasing, Assistive Gaming (Only on local builds), Plagraism Checking, Grammar Checking, Coding with Files, Image Detection, and Computer Handle (Being able to do things with your computer like make files, open websites, etc.).
